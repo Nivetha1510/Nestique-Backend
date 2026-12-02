@@ -926,6 +926,19 @@ class StoreTests(TestCase):
         self.assertEqual(body, {"image": "https://pub-x.r2.dev/site/hero.jpg", "x": "/other"})
         with override_settings(MEDIA_CDN_ORIGIN=""):
             self.assertEqual(json.loads(MediaUrlMiddleware(lambda r: make())(request).content)["image"], "/media/site/hero.jpg")
+        # CommonMiddleware sets Content-Length before the rewrite: it must match the longer body or the JSON is cut short
+        def with_length():
+            r = make()
+            r["Content-Length"] = str(len(r.content))
+            return r
+        with override_settings(MEDIA_CDN_ORIGIN="https://pub-x.r2.dev"):
+            r = MediaUrlMiddleware(lambda _: with_length())(request)
+        self.assertEqual(r["Content-Length"], str(len(r.content)))
+        # and through the real middleware stack
+        with override_settings(MEDIA_CDN_ORIGIN="https://pub-x.r2.dev"):
+            real = self.client.get("/api/site", HTTP_HOST="testserver")
+        self.assertEqual(int(real.get("Content-Length", len(real.content))), len(real.content))
+        json.loads(real.content)
 
     def test_brevo_backend_posts_to_the_api_and_never_logs_the_key(self):
         import urllib.error

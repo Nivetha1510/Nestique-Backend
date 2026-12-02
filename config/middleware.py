@@ -47,6 +47,8 @@ class MediaUrlMiddleware:
             body = response.content
             if b'"' + media in body:
                 response.content = body.replace(b'"' + media, b'"' + origin.encode() + b"/")
+                # the body got longer: a stale Content-Length (set earlier by CommonMiddleware) would cut the JSON short
+                response["Content-Length"] = str(len(response.content))
         return response
 
 
