@@ -213,7 +213,10 @@ if USE_S3:
     }
 
 # ---------------------------------------------------------------- email
-if env("EMAIL_HOST"):
+BREVO_API_KEY = env("BREVO_API_KEY", "").strip()  # online: sends over HTTPS because the host blocks SMTP ports
+if BREVO_API_KEY:
+    EMAIL_BACKEND = "config.brevo_email.BrevoEmailBackend"
+elif env("EMAIL_HOST"):
     EMAIL_BACKEND = "django.core.mail.backends.smtp.EmailBackend"
     EMAIL_HOST = env("EMAIL_HOST")
     EMAIL_PORT = int(env("EMAIL_PORT", "587"))

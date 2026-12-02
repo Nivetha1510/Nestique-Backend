@@ -1,0 +1,3821 @@
+[
+{
+  "model": "promotions.offer",
+  "pk": 1,
+  "fields": {
+    "title": "Sofa season",
+    "description": "On every sofa",
+    "percent": 15,
+    "product": null,
+    "category": 1,
+    "image_url": "",
+    "starts": null,
+    "ends": "2026-12-31T08:21:02.823Z",
+    "active": true
+  }
+},
+{
+  "model": "promotions.offer",
+  "pk": 2,
+  "fields": {
+    "title": "Light up",
+    "description": "On all lighting",
+    "percent": 10,
+    "product": null,
+    "category": 4,
+    "image_url": "",
+    "starts": null,
+    "ends": "2026-12-31T08:21:02.825Z",
+    "active": true
+  }
+},
+{
+  "model": "promotions.coupon",
+  "pk": 1,
+  "fields": {
+    "code": "WELCOME10",
+    "description": "10% off your first order",
+    "kind": "percent",
+    "value": 10,
+    "min_order": 5000,
+    "max_uses": 0,
+    "used": 0,
+    "valid_until": null,
+    "active": true
+  }
+},
+{
+  "model": "promotions.coupon",
+  "pk": 2,
+  "fields": {
+    "code": "FLAT1000",
+    "description": "₹1,000 off orders above ₹20,000",
+    "kind": "flat",
+    "value": 1000,
+    "min_order": 20000,
+    "max_uses": 0,
+    "used": 0,
+    "valid_until": null,
+    "active": true
+  }
+},
+{
+  "model": "cms.testimonial",
+  "pk": 10,
+  "fields": {
+    "name": "Priya R.",
+    "role": "",
+    "quote": "Absolutely love the sofa and living room collection! The quality is excellent and it has completely transformed our home.",
+    "rating": 5,
+    "photo_url": "/media/testimonials/priya-r.jpg",
+    "is_sample": true,
+    "visible": true,
+    "order": 0,
+    "product": null,
+    "purchase": null
+  }
+},
+{
+  "model": "cms.testimonial",
+  "pk": 11,
+  "fields": {
+    "name": "Arun K.",
+    "role": "",
+    "quote": "Great designs, timely delivery and safe packaging. The online 3D view helped us choose the perfect piece for our space.",
+    "rating": 5,
+    "photo_url": "/media/testimonials/arun-k.jpg",
+    "is_sample": true,
+    "visible": true,
+    "order": 1,
+    "product": null,
+    "purchase": null
+  }
+},
+{
+  "model": "cms.testimonial",
+  "pk": 12,
+  "fields": {
+    "name": "Meena S.",
+    "role": "",
+    "quote": "Beautiful and unique home decor items! The finishing and details are just like the pictures. Highly recommended!",
+    "rating": 5,
+    "photo_url": "/media/testimonials/meena-s.jpg",
+    "is_sample": true,
+    "visible": true,
+    "order": 2,
+    "product": null,
+    "purchase": null
+  }
+},
+{
+  "model": "cms.testimonial",
+  "pk": 13,
+  "fields": {
+    "name": "Sathish M.",
+    "role": "",
+    "quote": "The bedroom set is stylish, comfortable and very sturdy. Installation was quick and hassle-free.",
+    "rating": 5,
+    "photo_url": "/media/testimonials/sathish-m.jpg",
+    "is_sample": true,
+    "visible": true,
+    "order": 3,
+    "product": null,
+    "purchase": null
+  }
+},
+{
+  "model": "cms.testimonial",
+  "pk": 14,
+  "fields": {
+    "name": "Divya P.",
+    "role": "",
+    "quote": "I loved the variety of styles and budget-friendly options. The customer support team was very helpful throughout.",
+    "rating": 5,
+    "photo_url": "/media/testimonials/divya-p.jpg",
+    "is_sample": true,
+    "visible": true,
+    "order": 4,
+    "product": null,
+    "purchase": null
+  }
+},
+{
+  "model": "cms.testimonial",
+  "pk": 15,
+  "fields": {
+    "name": "Karthik V.",
+    "role": "",
+    "quote": "From browsing to delivery, the entire experience was smooth. The decor pieces add a premium look to our home.",
+    "rating": 5,
+    "photo_url": "/media/testimonials/karthik-v.jpg",
+    "is_sample": true,
+    "visible": true,
+    "order": 5,
+    "product": null,
+    "purchase": null
+  }
+},
+{
+  "model": "cms.section",
+  "pk": 1,
+  "fields": {
+    "page": 1,
+    "kind": "hero",
+    "label": "Hero slider",
+    "order": 0,
+    "visible": true,
+    "content": {
+      "slides": [
+        {
+          "text": "Explore our featured pieces in 3D, and see every room come together before it comes home.",
+          "image": "/media/site/living-warm.jpg",
+          "title": "Your space.",
+          "accent": "Your story.",
+          "kicker": "Home decor & furniture",
+          "cta_link": "/shop",
+          "cta_label": "Shop the collection",
+          "image_source": "AI-generated sample image"
+        },
+        {
+          "text": "Soft shapes, solid frames and colours that calm the room.",
+          "image": "/media/site/bedroom.jpg",
+          "title": "Rest,",
+          "accent": "beautifully.",
+          "kicker": "New in bedroom",
+          "cta_link": "/shop?category=beds",
+          "cta_label": "Explore beds",
+          "image_source": "AI-generated sample image"
+        },
+        {
+          "text": "Tell our assistant your room and budget, and it will pick matching pieces.",
+          "image": "/media/site/reading-nook.jpg",
+          "title": "A corner",
+          "accent": "made for you.",
+          "kicker": "Ask Nest, our stylist",
+          "cta_link": "/shop",
+          "cta_label": "See offers",
+          "image_source": "AI-generated sample image"
+        }
+      ]
+    }
+  }
+},
+{
+  "model": "cms.section",
+  "pk": 2,
+  "fields": {
+    "page": 1,
+    "kind": "furnish_room",
+    "label": "Furnish the room (3D)",
+    "order": 1,
+    "visible": true,
+    "content": {
+      "text": "Scroll to watch the room fill, switch styles, then shop the look below.",
+      "title": "An empty room.",
+      "accent": "A full home.",
+      "kicker": "Scroll to furnish",
+      "styles": [
+        {
+          "art": "#26262a",
+          "name": "Modern",
+          "wall": "#e9e4da",
+          "floor": "#b9a184",
+          "image": "/media/site/room-modern.jpg",
+          "products": "modern-grey-l-shaped-sectional-sofa:grey, modern-gold-framed-marble-side-table:gold, arc-floor-lamp:black, ivory-boucle-swivel-armchair:beige, industrial-black-metal-and-wood-bookshelf-styled-w:black, three-green-and-cream-ceramic-vases:beige"
+        },
+        {
+          "art": "#8c3b2e",
+          "name": "Classic",
+          "wall": "#eadcc3",
+          "floor": "#7a5134",
+          "image": "/media/site/room-classic.jpg",
+          "products": "emerald-velvet-sofa-in-warm-studio-light:green, teak-coffee-table:brown, modern-gold-arc-floor-lamp:gold, mustard-velvet-channel-tufted-lounge-chair:mustard, styled-walnut-bookshelf-with-natural-decor:brown, framed-botanical-geometry-in-gold-and-green:gold"
+        },
+        {
+          "art": "#3f6b55",
+          "name": "Earthy",
+          "wall": "#dcc6a8",
+          "floor": "#9c7653",
+          "image": "/media/site/room-earthy.jpg",
+          "products": "cream-boucle-loveseat-on-oak-legs:beige, warm-walnut-nesting-coffee-tables:brown, walnut-tripod-lamp-with-pothos-shelf-decor:brown, woven-rattan-accent-chair:beige, natural-braided-jute-rug-spiral:beige, ribbed-terracotta-pot-with-lush-monstera:terracotta"
+        }
+      ],
+      "shop_note": "Similar pieces from our store. Colours and shapes can differ from the room photo.",
+      "shop_title": "Shop this look",
+      "empty_image": "/media/site/room-empty.jpg",
+      "image_source": "AI-generated sample image"
+    }
+  }
+},
+{
+  "model": "cms.section",
+  "pk": 3,
+  "fields": {
+    "page": 1,
+    "kind": "featured_products",
+    "label": "Featured products",
+    "order": 2,
+    "visible": true,
+    "content": {
+      "limit": 8,
+      "title": "Featured",
+      "accent": "pieces",
+      "kicker": "Loved this season",
+      "cta_link": "/shop",
+      "cta_label": "View all"
+    }
+  }
+},
+{
+  "model": "cms.section",
+  "pk": 4,
+  "fields": {
+    "page": 1,
+    "kind": "story_build",
+    "label": "Scroll-built sofa",
+    "order": 3,
+    "visible": true,
+    "content": {
+      "title": "From timber to",
+      "video": "/media/site/sofa-build-scrub.mp4",
+      "accent": "home.",
+      "kicker": "Scroll to build",
+      "layers": [
+        {
+          "name": "Timber frame",
+          "text": "Seasoned hardwood rails carry the weight.",
+          "video_start": 0
+        },
+        {
+          "name": "Woven support",
+          "text": "Elastic belts spread pressure across the seat.",
+          "video_start": 1.3
+        },
+        {
+          "name": "Foam core",
+          "text": "High-density foam keeps its shape.",
+          "video_start": 2.1
+        },
+        {
+          "name": "Fabric cover",
+          "text": "Stitched upholstery in the colour you choose.",
+          "video_start": 3.6
+        }
+      ],
+      "image_source": "AI-generated sample image"
+    }
+  }
+},
+{
+  "model": "cms.section",
+  "pk": 5,
+  "fields": {
+    "page": 1,
+    "kind": "categories",
+    "label": "Shop by category",
+    "order": 5,
+    "visible": true,
+    "content": {
+      "title": "Shop by",
+      "accent": "category",
+      "kicker": "Browse",
+      "image_source": "AI-generated sample image"
+    }
+  }
+},
+{
+  "model": "cms.section",
+  "pk": 6,
+  "fields": {
+    "page": 1,
+    "kind": "offers",
+    "label": "Offers",
+    "order": 6,
+    "visible": true,
+    "content": {
+      "note": "Use code WELCOME10 for 10% off your first order above ₹5,000.",
+      "title": "Offers worth",
+      "accent": "a look",
+      "kicker": "Limited time"
+    }
+  }
+},
+{
+  "model": "cms.section",
+  "pk": 8,
+  "fields": {
+    "page": 1,
+    "kind": "product_gallery",
+    "label": "Turning gallery",
+    "order": 4,
+    "visible": true,
+    "content": {
+      "hint": "Drag to turn · hover to pause · click a piece to open it",
+      "title": "New arrivals,",
+      "accent": "turning for you.",
+      "kicker": "Just arrived",
+      "source": "new",
+      "category": ""
+    }
+  }
+},
+{
+  "model": "cms.section",
+  "pk": 9,
+  "fields": {
+    "page": 1,
+    "kind": "features",
+    "label": "Why NESTIQUE",
+    "order": 7,
+    "visible": true,
+    "content": {
+      "items": [
+        {
+          "text": "Rotate featured pieces in 3D before you buy.",
+          "title": "See it in 3D"
+        },
+        {
+          "text": "Offers, coupons, GST and delivery are shown before you pay.",
+          "title": "Honest pricing"
+        },
+        {
+          "text": "Follow your order from packing to your door.",
+          "title": "Track every step"
+        },
+        {
+          "text": "Nest answers questions and can build your cart with you.",
+          "title": "A stylist on call"
+        }
+      ],
+      "title": "Made to be",
+      "accent": "lived with",
+      "kicker": "Why NESTIQUE"
+    }
+  }
+},
+{
+  "model": "cms.section",
+  "pk": 10,
+  "fields": {
+    "page": 1,
+    "kind": "testimonials",
+    "label": "Testimonials",
+    "order": 8,
+    "visible": true,
+    "content": {
+      "image": "",
+      "title": "What Our Customers Say",
+      "accent": "",
+      "kicker": "Customer Testimonials"
+    }
+  }
+},
+{
+  "model": "cms.section",
+  "pk": 11,
+  "fields": {
+    "page": 1,
+    "kind": "blog_latest",
+    "label": "From the journal",
+    "order": 9,
+    "visible": true,
+    "content": {
+      "limit": 3,
+      "title": "Ideas for",
+      "accent": "every room",
+      "kicker": "The journal"
+    }
+  }
+},
+{
+  "model": "cms.section",
+  "pk": 12,
+  "fields": {
+    "page": 1,
+    "kind": "cta_banner",
+    "label": "Closing banner",
+    "order": 10,
+    "visible": true,
+    "content": {
+      "text": "Start with one piece, or let Nest plan the whole room.",
+      "image": "/media/site/living-emerald.jpg",
+      "title": "Ready to tell",
+      "accent": "your story?",
+      "cta_link": "/shop",
+      "cta_label": "Start shopping"
+    }
+  }
+},
+{
+  "model": "cms.section",
+  "pk": 13,
+  "fields": {
+    "page": 2,
+    "kind": "image_text",
+    "label": "Our story",
+    "order": 0,
+    "visible": true,
+    "content": {
+      "text": "NESTIQUE makes furniture and decor for homes that tell their own story. We pair honest materials with designs you can explore in 3D, so you know exactly what is coming home.",
+      "image": "/media/site/studio.jpg",
+      "title": "Creative, distinctive,",
+      "accent": "contemporary.",
+      "kicker": "About us",
+      "cta_link": "/shop",
+      "cta_label": "Shop now",
+      "image_source": "AI-generated sample image"
+    }
+  }
+},
+{
+  "model": "cms.section",
+  "pk": 14,
+  "fields": {
+    "page": 2,
+    "kind": "features",
+    "label": "Our values",
+    "order": 1,
+    "visible": true,
+    "content": {
+      "items": [
+        {
+          "text": "Solid frames and careful finishing.",
+          "title": "Craft"
+        },
+        {
+          "text": "Clear prices and clear policies.",
+          "title": "Clarity"
+        },
+        {
+          "text": "Help before and after you buy.",
+          "title": "Care"
+        }
+      ],
+      "title": "Our",
+      "accent": "values",
+      "kicker": "What we care about"
+    }
+  }
+},
+{
+  "model": "cms.section",
+  "pk": 15,
+  "fields": {
+    "page": 2,
+    "kind": "story_layers",
+    "label": "How it is made",
+    "order": 2,
+    "visible": true,
+    "content": {
+      "title": "Built in",
+      "video": "/media/site/sofa-layers-scrub.mp4",
+      "accent": "layers.",
+      "kicker": "How it is made",
+      "layers": [
+        {
+          "name": "Timber frame",
+          "text": "The strong base.",
+          "video_start": 3.5
+        },
+        {
+          "name": "Woven support",
+          "text": "The springy middle.",
+          "video_start": 4.25
+        },
+        {
+          "name": "Foam core",
+          "text": "The comfort.",
+          "video_start": 4.5
+        },
+        {
+          "name": "Fabric cover",
+          "text": "The finish you choose.",
+          "video_start": 5.75
+        }
+      ],
+      "image_source": "AI-generated sample image"
+    }
+  }
+},
+{
+  "model": "cms.section",
+  "pk": 16,
+  "fields": {
+    "page": 2,
+    "kind": "cta_banner",
+    "label": "About banner",
+    "order": 3,
+    "visible": true,
+    "content": {
+      "text": "Questions about a piece? We are happy to help.",
+      "image": "/media/site/console.jpg",
+      "title": "Come",
+      "accent": "say hello.",
+      "cta_link": "/contact",
+      "cta_label": "Contact us"
+    }
+  }
+},
+{
+  "model": "cms.section",
+  "pk": 17,
+  "fields": {
+    "page": 3,
+    "kind": "contact_info",
+    "label": "Contact details",
+    "order": 0,
+    "visible": true,
+    "content": {
+      "text": "Write to us about orders, custom sizes or styling advice.",
+      "hours": "Mon–Sat, 10 am – 7 pm",
+      "title": "We'd love to",
+      "accent": "hear from you",
+      "kicker": "Contact"
+    }
+  }
+},
+{
+  "model": "cms.section",
+  "pk": 18,
+  "fields": {
+    "page": 3,
+    "kind": "contact_form",
+    "label": "Contact form",
+    "order": 1,
+    "visible": true,
+    "content": {
+      "title": "Send a message",
+      "button": "Send message",
+      "success": "Thank you! Your message has been sent successfully. We'll be in touch soon."
+    }
+  }
+},
+{
+  "model": "cms.page",
+  "pk": 1,
+  "fields": {
+    "slug": "home",
+    "title": "Home",
+    "meta_description": ""
+  }
+},
+{
+  "model": "cms.page",
+  "pk": 2,
+  "fields": {
+    "slug": "about",
+    "title": "About",
+    "meta_description": ""
+  }
+},
+{
+  "model": "cms.page",
+  "pk": 3,
+  "fields": {
+    "slug": "contact",
+    "title": "Contact",
+    "meta_description": ""
+  }
+},
+{
+  "model": "cms.navitem",
+  "pk": 1,
+  "fields": {
+    "label": "Home",
+    "url": "/",
+    "order": 0,
+    "visible": true
+  }
+},
+{
+  "model": "cms.navitem",
+  "pk": 2,
+  "fields": {
+    "label": "Shop",
+    "url": "/shop",
+    "order": 1,
+    "visible": true
+  }
+},
+{
+  "model": "cms.navitem",
+  "pk": 3,
+  "fields": {
+    "label": "About",
+    "url": "/about",
+    "order": 2,
+    "visible": true
+  }
+},
+{
+  "model": "cms.navitem",
+  "pk": 4,
+  "fields": {
+    "label": "Blog",
+    "url": "/blog",
+    "order": 3,
+    "visible": true
+  }
+},
+{
+  "model": "cms.navitem",
+  "pk": 5,
+  "fields": {
+    "label": "Contact",
+    "url": "/contact",
+    "order": 4,
+    "visible": true
+  }
+},
+{
+  "model": "cms.navitem",
+  "pk": 6,
+  "fields": {
+    "label": "Track order",
+    "url": "/track",
+    "order": 5,
+    "visible": true
+  }
+},
+{
+  "model": "cms.footerlink",
+  "pk": 1,
+  "fields": {
+    "column": "Shop",
+    "label": "All products",
+    "url": "/shop",
+    "order": 0,
+    "visible": true
+  }
+},
+{
+  "model": "cms.footerlink",
+  "pk": 2,
+  "fields": {
+    "column": "Shop",
+    "label": "Sofas",
+    "url": "/shop?category=sofas",
+    "order": 1,
+    "visible": true
+  }
+},
+{
+  "model": "cms.footerlink",
+  "pk": 3,
+  "fields": {
+    "column": "Shop",
+    "label": "Lighting",
+    "url": "/shop?category=lighting",
+    "order": 2,
+    "visible": true
+  }
+},
+{
+  "model": "cms.footerlink",
+  "pk": 4,
+  "fields": {
+    "column": "Help",
+    "label": "Track order",
+    "url": "/track",
+    "order": 3,
+    "visible": true
+  }
+},
+{
+  "model": "cms.footerlink",
+  "pk": 5,
+  "fields": {
+    "column": "Help",
+    "label": "Contact",
+    "url": "/contact",
+    "order": 4,
+    "visible": true
+  }
+},
+{
+  "model": "cms.footerlink",
+  "pk": 6,
+  "fields": {
+    "column": "Help",
+    "label": "My account",
+    "url": "/account",
+    "order": 5,
+    "visible": true
+  }
+},
+{
+  "model": "cms.footerlink",
+  "pk": 7,
+  "fields": {
+    "column": "Company",
+    "label": "About",
+    "url": "/about",
+    "order": 6,
+    "visible": true
+  }
+},
+{
+  "model": "cms.footerlink",
+  "pk": 8,
+  "fields": {
+    "column": "Company",
+    "label": "Journal",
+    "url": "/blog",
+    "order": 7,
+    "visible": true
+  }
+},
+{
+  "model": "cms.footerlink",
+  "pk": 9,
+  "fields": {
+    "column": "Quick Links",
+    "label": "Home",
+    "url": "/",
+    "order": 0,
+    "visible": true
+  }
+},
+{
+  "model": "cms.footerlink",
+  "pk": 10,
+  "fields": {
+    "column": "Quick Links",
+    "label": "Shop",
+    "url": "/shop",
+    "order": 1,
+    "visible": true
+  }
+},
+{
+  "model": "cms.footerlink",
+  "pk": 11,
+  "fields": {
+    "column": "Quick Links",
+    "label": "About",
+    "url": "/about",
+    "order": 2,
+    "visible": true
+  }
+},
+{
+  "model": "cms.footerlink",
+  "pk": 12,
+  "fields": {
+    "column": "Quick Links",
+    "label": "Journal",
+    "url": "/blog",
+    "order": 3,
+    "visible": true
+  }
+},
+{
+  "model": "cms.footerlink",
+  "pk": 13,
+  "fields": {
+    "column": "Quick Links",
+    "label": "Contact",
+    "url": "/contact",
+    "order": 4,
+    "visible": true
+  }
+},
+{
+  "model": "cms.footerlink",
+  "pk": 14,
+  "fields": {
+    "column": "Quick Links",
+    "label": "Track order",
+    "url": "/track",
+    "order": 5,
+    "visible": true
+  }
+},
+{
+  "model": "cms.footerlink",
+  "pk": 15,
+  "fields": {
+    "column": "Quick Links",
+    "label": "My account",
+    "url": "/account",
+    "order": 6,
+    "visible": true
+  }
+},
+{
+  "model": "cms.sitesettings",
+  "pk": 1,
+  "fields": {
+    "brand": "NESTIQUE",
+    "tagline": "Your Space. Your Story.",
+    "logo_url": "",
+    "announcement": "Free delivery on orders above ₹25,000 · Use WELCOME10 for 10% off",
+    "email": "admin@nestique.com",
+    "phone": "+91 987456123",
+    "address": "Cross Cut Road, Gandhipuram,\nCoimbatore. 641621",
+    "social": {
+      "x": "https://x.com/i/flow/login",
+      "facebook": "https://www.facebook.com/login/",
+      "instagram": "https://www.instagram.com/accounts/login/"
+    },
+    "footer_about": "Creative, distinctive and contemporary furniture and decor. Your Space. Your Story.",
+    "copyright": "© {year} NESTIQUE. All rights reserved.",
+    "preview_note": "Simplified 3D preview",
+    "demo_banner": "Demo store: products, prices and reviews are samples. No real orders are fulfilled.",
+    "otp_for_google": true,
+    "tax_percent": 18,
+    "shipping_fee": 499,
+    "free_shipping_over": 25000,
+    "agent_name": "Nest",
+    "agent_greeting": "Hi! I'm Nest. Ask me about products, offers, delivery or your orders."
+  }
+},
+{
+  "model": "blog.post",
+  "pk": 1,
+  "fields": {
+    "title": "How to plan a cosy reading corner",
+    "slug": "plan-a-cosy-reading-corner",
+    "excerpt": "Choose a chair, a light and a little storage, and a quiet corner becomes your favourite spot.",
+    "body": "A reading corner needs only three things: a chair you can sink into, good light and somewhere to put your book down.\n\n## Start with the chair\nPick an armchair with a supportive back and arms at a comfortable height. Compact chairs fit small rooms without crowding them.\n\n## Add warm light\nA floor lamp placed slightly behind your shoulder lights the page without glare. Warm white bulbs feel calmer in the evening.\n\n## Finish with a shelf and a plant\nAn open shelf keeps your next book close, and a plant softens the corner.",
+    "cover_url": "/media/site/reading-nook.jpg",
+    "cover_source": "AI-generated sample image",
+    "author": "NESTIQUE Studio",
+    "is_sample": true,
+    "published": true,
+    "published_at": "2026-11-30T08:21:02.846Z"
+  }
+},
+{
+  "model": "blog.post",
+  "pk": 2,
+  "fields": {
+    "title": "Choosing a sofa colour for small rooms",
+    "slug": "sofa-colour-for-small-rooms",
+    "excerpt": "Light neutrals open up a room, while deep greens add warmth without feeling heavy.",
+    "body": "Colour changes how big a room feels.\n\n## Light and airy\nBeige and soft grey reflect light and make a small room feel open.\n\n## Deep and cosy\nForest green and mustard feel rich and warm. Balance them with light walls and wooden accents.\n\n## Try it first\nUse the colour switcher on any product page to see each option in 3D.",
+    "cover_url": "/media/site/living-warm.jpg",
+    "cover_source": "AI-generated sample image",
+    "author": "NESTIQUE Studio",
+    "is_sample": true,
+    "published": true,
+    "published_at": "2026-11-27T08:21:02.847Z"
+  }
+},
+{
+  "model": "blog.post",
+  "pk": 3,
+  "fields": {
+    "title": "Caring for wooden furniture",
+    "slug": "caring-for-wooden-furniture",
+    "excerpt": "Simple habits keep wood looking good for years.",
+    "body": "Wood is easy to care for if you follow a few habits.\n\n## Dust gently\nUse a soft, dry cloth. Avoid sprays with alcohol or ammonia.\n\n## Mind the sun and damp\nDirect sun fades finishes, and damp walls can swell wood. Leave a small gap between furniture and walls.\n\n## Use coasters\nHot cups and wet glasses can mark the surface.",
+    "cover_url": "/media/site/console.jpg",
+    "cover_source": "AI-generated sample image",
+    "author": "NESTIQUE Studio",
+    "is_sample": true,
+    "published": true,
+    "published_at": "2026-11-24T08:21:02.848Z"
+  }
+},
+{
+  "model": "agent.knowledgearticle",
+  "pk": 1,
+  "fields": {
+    "title": "Delivery and shipping",
+    "content": "We deliver across India. Orders are usually dispatched in 2–4 working days and delivered in 5–10 working days, depending on the city. Delivery is free for orders of ₹25,000 or more after discounts; otherwise a flat ₹499 delivery charge applies. You will receive the courier name and tracking number by email when your order ships.",
+    "tags": "delivery shipping dispatch time charges",
+    "is_sample": true,
+    "active": true,
+    "updated": "2026-12-01T08:21:02.837Z"
+  }
+},
+{
+  "model": "agent.knowledgearticle",
+  "pk": 2,
+  "fields": {
+    "title": "Returns and refunds",
+    "content": "Unused items in original packaging can be returned within 7 days of delivery. If an item arrives damaged, email us photos within 48 hours and we will arrange a replacement or refund. Refunds go back to the original payment method within 5–7 working days after we receive the item. Cash on Delivery refunds are made by bank transfer.",
+    "tags": "return refund exchange damaged",
+    "is_sample": true,
+    "active": true,
+    "updated": "2026-12-01T08:21:02.838Z"
+  }
+},
+{
+  "model": "agent.knowledgearticle",
+  "pk": 3,
+  "fields": {
+    "title": "Warranty",
+    "content": "Sofa, chair and bed frames carry a 1-year warranty against manufacturing defects. Fabric, foam and finishes carry a 6-month warranty. The warranty does not cover normal wear, misuse or damage from moisture or direct sunlight.",
+    "tags": "warranty guarantee frame",
+    "is_sample": true,
+    "active": true,
+    "updated": "2026-12-01T08:21:02.839Z"
+  }
+},
+{
+  "model": "agent.knowledgearticle",
+  "pk": 4,
+  "fields": {
+    "title": "Payment options",
+    "content": "You can pay online through Razorpay (cards, UPI, net banking and wallets) or choose Cash on Delivery. Prices are in Indian rupees. GST is added at checkout and shown before you pay.",
+    "tags": "payment cod cash upi card razorpay",
+    "is_sample": true,
+    "active": true,
+    "updated": "2026-12-01T08:21:02.839Z"
+  }
+},
+{
+  "model": "agent.knowledgearticle",
+  "pk": 5,
+  "fields": {
+    "title": "Order tracking",
+    "content": "Sign in and open My Orders to see each order's status and tracking history. You can also use the Track Order page with your order number and email. We email you whenever the status changes.",
+    "tags": "track order status tracking number",
+    "is_sample": true,
+    "active": true,
+    "updated": "2026-12-01T08:21:02.840Z"
+  }
+},
+{
+  "model": "agent.knowledgearticle",
+  "pk": 6,
+  "fields": {
+    "title": "Furniture care",
+    "content": "Dust wooden furniture with a soft dry cloth and avoid harsh chemicals. Keep furniture away from direct sunlight and damp walls. Vacuum fabric gently and blot spills straight away with a clean cloth.",
+    "tags": "care clean maintain wood fabric",
+    "is_sample": true,
+    "active": true,
+    "updated": "2026-12-01T08:21:02.840Z"
+  }
+},
+{
+  "model": "agent.knowledgearticle",
+  "pk": 7,
+  "fields": {
+    "title": "Assembly",
+    "content": "Sofas, armchairs and lamps arrive ready to use. Beds, desks, tables and shelves need simple assembly with the tools included. Free assembly is available in selected cities; ask us on the Contact page.",
+    "tags": "assembly install setup",
+    "is_sample": true,
+    "active": true,
+    "updated": "2026-12-01T08:21:02.841Z"
+  }
+},
+{
+  "model": "agent.knowledgearticle",
+  "pk": 8,
+  "fields": {
+    "title": "Contact and store hours",
+    "content": "You can reach us through the Contact page or by email. Our team replies Monday to Saturday, 10 am to 7 pm.",
+    "tags": "contact phone email hours support",
+    "is_sample": true,
+    "active": true,
+    "updated": "2026-12-01T08:21:02.842Z"
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 1,
+  "fields": {
+    "product": 1,
+    "url": "/media/site/sofa-emerald.jpg",
+    "alt": "Aria 3-Seater Sofa",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 2,
+  "fields": {
+    "product": 2,
+    "url": "/media/site/chair-boucle.jpg",
+    "alt": "Nook Lounge Armchair",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 3,
+  "fields": {
+    "product": 3,
+    "url": "/media/site/table-walnut.jpg",
+    "alt": "Teak Coffee Table",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 4,
+  "fields": {
+    "product": 6,
+    "url": "/media/site/lamp-arc.jpg",
+    "alt": "Arc Floor Lamp",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 5,
+  "fields": {
+    "product": 11,
+    "url": "/media/products/cozy-modern-canopy-bed-retreat.jpg",
+    "alt": "Cozy Modern Canopy Bed Retreat",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 6,
+  "fields": {
+    "product": 12,
+    "url": "/media/products/elegant-grey-upholstered-bed-with-green-accents.jpg",
+    "alt": "Elegant Grey Upholstered Bed with Green Accents",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 7,
+  "fields": {
+    "product": 13,
+    "url": "/media/products/elegant-king-bed-with-green-accents.jpg",
+    "alt": "Elegant King Bed with Green Accents",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 8,
+  "fields": {
+    "product": 14,
+    "url": "/media/products/emerald-velvet-tufted-bed-with-botanical-accents.jpg",
+    "alt": "Emerald Velvet Tufted Bed with Botanical Accents",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 9,
+  "fields": {
+    "product": 15,
+    "url": "/media/products/modern-walnut-storage-bed-with-green-accents.jpg",
+    "alt": "Modern Walnut Storage Bed with Green Accents",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 10,
+  "fields": {
+    "product": 16,
+    "url": "/media/products/natural-wood-rattan-bed-with-green-accents.jpg",
+    "alt": "Natural Wood Rattan Bed with Green Accents",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 11,
+  "fields": {
+    "product": 17,
+    "url": "/media/products/sage-accents-on-a-white-bunk-bed.jpg",
+    "alt": "Sage Accents on a White Bunk Bed",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 12,
+  "fields": {
+    "product": 18,
+    "url": "/media/products/terracotta-scalloped-headboard-bed.jpg",
+    "alt": "Terracotta Scalloped Headboard Bed",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 13,
+  "fields": {
+    "product": 19,
+    "url": "/media/products/walnut-bed-with-sage-green-accents.jpg",
+    "alt": "Walnut Bed with Sage Green Accents",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 14,
+  "fields": {
+    "product": 20,
+    "url": "/media/products/warm-teak-platform-bed-retreat.jpg",
+    "alt": "Warm Teak Platform Bed Retreat",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 15,
+  "fields": {
+    "product": 21,
+    "url": "/media/products/classic-cognac-leather-wingback-chair.jpg",
+    "alt": "Classic Cognac Leather Wingback Chair",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 16,
+  "fields": {
+    "product": 22,
+    "url": "/media/products/emerald-velvet-chair-with-gold-legs.jpg",
+    "alt": "Emerald Velvet Chair with Gold Legs",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 17,
+  "fields": {
+    "product": 23,
+    "url": "/media/products/green-velvet-bar-stool.jpg",
+    "alt": "Green Velvet Bar Stool",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 18,
+  "fields": {
+    "product": 24,
+    "url": "/media/products/ivory-boucle-swivel-armchair.jpg",
+    "alt": "Ivory Bouclé Swivel Armchair",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 19,
+  "fields": {
+    "product": 25,
+    "url": "/media/products/ivory-boucle-swivel-chair-on-brass-pedestal.jpg",
+    "alt": "Ivory Bouclé Swivel Chair on Brass Pedestal",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 20,
+  "fields": {
+    "product": 26,
+    "url": "/media/products/mid-century-cane-dining-chair.jpg",
+    "alt": "Mid-Century Cane Dining Chair",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 21,
+  "fields": {
+    "product": 27,
+    "url": "/media/products/modern-ergonomic-office-chair.jpg",
+    "alt": "Modern Ergonomic Office Chair",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 22,
+  "fields": {
+    "product": 28,
+    "url": "/media/products/mustard-velvet-channel-tufted-lounge-chair.jpg",
+    "alt": "Mustard Velvet Channel-Tufted Lounge Chair",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 23,
+  "fields": {
+    "product": 29,
+    "url": "/media/products/warm-wooden-folding-chair.jpg",
+    "alt": "Warm Wooden Folding Chair",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 24,
+  "fields": {
+    "product": 30,
+    "url": "/media/products/woven-rattan-accent-chair.jpg",
+    "alt": "Woven Rattan Accent Chair",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 25,
+  "fields": {
+    "product": 31,
+    "url": "/media/products/cozy-boho-macrame-wall-display.jpg",
+    "alt": "Cozy Boho Macramé Wall Display",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 26,
+  "fields": {
+    "product": 32,
+    "url": "/media/products/cozy-botanical-scented-candle-trio.jpg",
+    "alt": "Cozy Botanical Scented Candle Trio",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 27,
+  "fields": {
+    "product": 33,
+    "url": "/media/products/elegant-brass-framed-round-mirror.jpg",
+    "alt": "Elegant Brass-Framed Round Mirror",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 28,
+  "fields": {
+    "product": 34,
+    "url": "/media/products/framed-botanical-geometry-in-gold-and-green.jpg",
+    "alt": "Framed Botanical Geometry in Gold and Green",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 29,
+  "fields": {
+    "product": 35,
+    "url": "/media/products/hammered-brass-lotus-bowl.jpg",
+    "alt": "Hammered Brass Lotus Bowl",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 30,
+  "fields": {
+    "product": 36,
+    "url": "/media/products/luxe-emerald-and-gold-pillow-arrangement.jpg",
+    "alt": "Luxe Emerald and Gold Pillow Arrangement",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 31,
+  "fields": {
+    "product": 37,
+    "url": "/media/products/natural-braided-jute-rug-spiral.jpg",
+    "alt": "Natural Braided Jute Rug Spiral",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 32,
+  "fields": {
+    "product": 38,
+    "url": "/media/products/ribbed-terracotta-pot-with-lush-monstera.jpg",
+    "alt": "Ribbed Terracotta Pot with Lush Monstera",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 33,
+  "fields": {
+    "product": 39,
+    "url": "/media/products/three-green-and-cream-ceramic-vases.jpg",
+    "alt": "Three Green and Cream Ceramic Vases",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 34,
+  "fields": {
+    "product": 40,
+    "url": "/media/products/warm-botanical-gallery-display.jpg",
+    "alt": "Warm Botanical Gallery Display",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 35,
+  "fields": {
+    "product": 41,
+    "url": "/media/products/adjustable-black-lamp-with-warm-glow.jpg",
+    "alt": "Adjustable Black Lamp with Warm Glow",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 36,
+  "fields": {
+    "product": 42,
+    "url": "/media/products/antique-brass-fluted-glass-sconce.jpg",
+    "alt": "Antique Brass Fluted Glass Sconce",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 37,
+  "fields": {
+    "product": 43,
+    "url": "/media/products/brushed-gold-chandelier-with-ribbed-glass-shades.jpg",
+    "alt": "Brushed Gold Chandelier with Ribbed Glass Shades",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 38,
+  "fields": {
+    "product": 44,
+    "url": "/media/products/brushed-gold-pendant-light-glow.jpg",
+    "alt": "Brushed Gold Pendant Light Glow",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 39,
+  "fields": {
+    "product": 45,
+    "url": "/media/products/cream-ribbed-ceramic-table-lamp.jpg",
+    "alt": "Cream Ribbed Ceramic Table Lamp",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 40,
+  "fields": {
+    "product": 46,
+    "url": "/media/products/modern-gold-arc-floor-lamp.jpg",
+    "alt": "Modern Gold Arc Floor Lamp",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 41,
+  "fields": {
+    "product": 47,
+    "url": "/media/products/terracotta-leaf-relief-table-lamp.jpg",
+    "alt": "Terracotta Leaf-Relief Table Lamp",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 42,
+  "fields": {
+    "product": 48,
+    "url": "/media/products/walnut-tripod-lamp-with-pothos-shelf-decor.jpg",
+    "alt": "Walnut Tripod Lamp with Pothos Shelf Decor",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 43,
+  "fields": {
+    "product": 49,
+    "url": "/media/products/warm-glow-ribbed-paper-lantern.jpg",
+    "alt": "Warm Glow Ribbed Paper Lantern",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 44,
+  "fields": {
+    "product": 50,
+    "url": "/media/products/woven-rattan-pendant-lamp.jpg",
+    "alt": "Woven Rattan Pendant Lamp",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 45,
+  "fields": {
+    "product": 51,
+    "url": "/media/products/cream-boucle-loveseat-on-oak-legs.jpg",
+    "alt": "Cream Bouclé Loveseat on Oak Legs",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 46,
+  "fields": {
+    "product": 52,
+    "url": "/media/products/elegant-ivory-sofa-with-botanical-accents.jpg",
+    "alt": "Elegant Ivory Sofa with Botanical Accents",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 47,
+  "fields": {
+    "product": 53,
+    "url": "/media/products/emerald-velvet-sofa-in-warm-studio-light.jpg",
+    "alt": "Emerald Velvet Sofa in Warm Studio Light",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 48,
+  "fields": {
+    "product": 54,
+    "url": "/media/products/luxurious-midnight-blue-chesterfield-sofa.jpg",
+    "alt": "Luxurious Midnight Blue Chesterfield Sofa",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 49,
+  "fields": {
+    "product": 55,
+    "url": "/media/products/modern-charcoal-sectional-with-cream-accents.jpg",
+    "alt": "Modern Charcoal Sectional with Cream Accents",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 50,
+  "fields": {
+    "product": 56,
+    "url": "/media/products/modern-grey-l-shaped-sectional-sofa.jpg",
+    "alt": "Modern Grey L-Shaped Sectional Sofa",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 51,
+  "fields": {
+    "product": 57,
+    "url": "/media/products/modern-terracotta-leather-sofa.jpg",
+    "alt": "Modern Terracotta Leather Sofa",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 52,
+  "fields": {
+    "product": 58,
+    "url": "/media/products/mustard-velvet-mid-century-loveseat.jpg",
+    "alt": "Mustard Velvet Mid-Century Loveseat",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 53,
+  "fields": {
+    "product": 59,
+    "url": "/media/products/olive-green-reclining-sofa.jpg",
+    "alt": "Olive Green Reclining Sofa",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 54,
+  "fields": {
+    "product": 60,
+    "url": "/media/products/teal-velvet-sofa-bed-showcase.jpg",
+    "alt": "Teal Velvet Sofa Bed Showcase",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 55,
+  "fields": {
+    "product": 61,
+    "url": "/media/products/elegant-white-wardrobe-with-gold-trim.jpg",
+    "alt": "Elegant White Wardrobe with Gold Trim",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 56,
+  "fields": {
+    "product": 62,
+    "url": "/media/products/industrial-black-metal-and-wood-bookshelf-styled-w.jpg",
+    "alt": "Industrial Black Metal and Wood Bookshelf Styled with Decor",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 57,
+  "fields": {
+    "product": 63,
+    "url": "/media/products/mid-century-rattan-sideboard-with-botanical-decor.jpg",
+    "alt": "Mid-Century Rattan Sideboard with Botanical Decor",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 58,
+  "fields": {
+    "product": 64,
+    "url": "/media/products/mid-century-walnut-tv-console-with-decor.jpg",
+    "alt": "Mid-Century Walnut TV Console with Decor",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 59,
+  "fields": {
+    "product": 65,
+    "url": "/media/products/styled-walnut-bookshelf-with-natural-decor.jpg",
+    "alt": "Styled Walnut Bookshelf with Natural Decor",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 60,
+  "fields": {
+    "product": 66,
+    "url": "/media/products/walnut-glass-front-display-cabinet.jpg",
+    "alt": "Walnut Glass-Front Display Cabinet",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 61,
+  "fields": {
+    "product": 67,
+    "url": "/media/products/walnut-shoe-bench-with-pothos-plant.jpg",
+    "alt": "Walnut Shoe Bench with Pothos Plant",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 62,
+  "fields": {
+    "product": 68,
+    "url": "/media/products/warm-oak-dresser-with-greenery-and-vases.jpg",
+    "alt": "Warm Oak Dresser with Greenery and Vases",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 63,
+  "fields": {
+    "product": 69,
+    "url": "/media/products/warm-walnut-shelf-vignette.jpg",
+    "alt": "Warm Walnut Shelf Vignette",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 64,
+  "fields": {
+    "product": 70,
+    "url": "/media/products/woven-wicker-basket-collection.jpg",
+    "alt": "Woven Wicker Basket Collection",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 65,
+  "fields": {
+    "product": 71,
+    "url": "/media/products/elegant-gold-console-table-display.jpg",
+    "alt": "Elegant Gold Console Table Display",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 66,
+  "fields": {
+    "product": 72,
+    "url": "/media/products/minimalist-white-writing-desk-with-brass-handle.jpg",
+    "alt": "Minimalist White Writing Desk with Brass Handle",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 67,
+  "fields": {
+    "product": 73,
+    "url": "/media/products/modern-gold-framed-marble-side-table.jpg",
+    "alt": "Modern Gold-Framed Marble Side Table",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 68,
+  "fields": {
+    "product": 74,
+    "url": "/media/products/modern-walnut-study-desk-with-shelving.jpg",
+    "alt": "Modern Walnut Study Desk with Shelving",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 69,
+  "fields": {
+    "product": 75,
+    "url": "/media/products/round-teak-coffee-table-with-lower-shelf.jpg",
+    "alt": "Round Teak Coffee Table with Lower Shelf",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 70,
+  "fields": {
+    "product": 76,
+    "url": "/media/products/walnut-dining-set-with-greenery.jpg",
+    "alt": "Walnut Dining Set with Greenery",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 71,
+  "fields": {
+    "product": 77,
+    "url": "/media/products/walnut-folding-laptop-tray-table.jpg",
+    "alt": "Walnut Folding Laptop Tray Table",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 72,
+  "fields": {
+    "product": 78,
+    "url": "/media/products/walnut-tulip-pedestal-dining-table.jpg",
+    "alt": "Walnut Tulip Pedestal Dining Table",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 73,
+  "fields": {
+    "product": 79,
+    "url": "/media/products/warm-oak-dining-set-with-woven-accents.jpg",
+    "alt": "Warm Oak Dining Set with Woven Accents",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 74,
+  "fields": {
+    "product": 80,
+    "url": "/media/products/warm-walnut-nesting-coffee-tables.jpg",
+    "alt": "Warm Walnut Nesting Coffee Tables",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 75,
+  "fields": {
+    "product": 4,
+    "url": "/media/products/mid-century-cane-dining-chair.jpg",
+    "alt": "Study Chair",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 76,
+  "fields": {
+    "product": 5,
+    "url": "/media/products/minimalist-white-writing-desk-with-brass-handle.jpg",
+    "alt": "Writing Desk",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 77,
+  "fields": {
+    "product": 7,
+    "url": "/media/products/styled-walnut-bookshelf-with-natural-decor.jpg",
+    "alt": "Open Bookshelf",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 78,
+  "fields": {
+    "product": 8,
+    "url": "/media/products/elegant-grey-upholstered-bed-with-green-accents.jpg",
+    "alt": "Haven Queen Bed",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 79,
+  "fields": {
+    "product": 9,
+    "url": "/media/products/ribbed-terracotta-pot-with-lush-monstera.jpg",
+    "alt": "Terracotta Planter",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.productimage",
+  "pk": 80,
+  "fields": {
+    "product": 10,
+    "url": "/media/products/warm-oak-dining-set-with-woven-accents.jpg",
+    "alt": "Oak Dining Table",
+    "source": "AI-generated sample image",
+    "order": 0
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 1,
+  "fields": {
+    "name": "Aria 3-Seater Sofa",
+    "slug": "aria-3-seater-sofa",
+    "category": 1,
+    "room": "Living Room",
+    "description": "A deep-seated sofa with soft feather-blend cushions on a solid wood base. Seats three comfortably.",
+    "price": 32999,
+    "stock": 8,
+    "colors": [
+      "green",
+      "beige",
+      "grey"
+    ],
+    "shape": "sofa",
+    "model_url": "",
+    "featured": true,
+    "active": true,
+    "created": "2026-12-01T08:21:02.803Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 2,
+  "fields": {
+    "name": "Nook Lounge Armchair",
+    "slug": "nook-lounge-armchair",
+    "category": 2,
+    "room": "Living Room",
+    "description": "A compact armchair with a supportive back, made for reading corners and small living rooms.",
+    "price": 12499,
+    "stock": 11,
+    "colors": [
+      "beige",
+      "mustard",
+      "green",
+      "grey"
+    ],
+    "shape": "armchair",
+    "model_url": "",
+    "featured": true,
+    "active": true,
+    "created": "2026-12-01T08:21:02.805Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 3,
+  "fields": {
+    "name": "Teak Coffee Table",
+    "slug": "teak-coffee-table",
+    "category": 3,
+    "room": "Living Room",
+    "description": "A low round table with a teak-finish top and a lower shelf for books and trays.",
+    "price": 7999,
+    "stock": 14,
+    "colors": [
+      "brown",
+      "black",
+      "white"
+    ],
+    "shape": "coffee_table",
+    "model_url": "",
+    "featured": true,
+    "active": true,
+    "created": "2026-12-01T08:21:02.807Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 4,
+  "fields": {
+    "name": "Study Chair",
+    "slug": "study-chair",
+    "category": 2,
+    "room": "Study",
+    "description": "An upright chair with a slim wooden frame for desks and dining tables.",
+    "price": 3499,
+    "stock": 25,
+    "colors": [
+      "brown",
+      "black",
+      "white"
+    ],
+    "shape": "chair",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T08:21:02.808Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 5,
+  "fields": {
+    "name": "Writing Desk",
+    "slug": "writing-desk",
+    "category": 3,
+    "room": "Study",
+    "description": "A simple desk with a drawer unit, sized for laptops and home offices.",
+    "price": 6999,
+    "stock": 10,
+    "colors": [
+      "brown",
+      "white",
+      "black"
+    ],
+    "shape": "desk",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T08:21:02.811Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 6,
+  "fields": {
+    "name": "Arc Floor Lamp",
+    "slug": "arc-floor-lamp",
+    "category": 4,
+    "room": "Living Room",
+    "description": "A tall lamp with a linen shade that gives warm, even light.",
+    "price": 2799,
+    "stock": 20,
+    "colors": [
+      "black",
+      "gold",
+      "white"
+    ],
+    "shape": "lamp",
+    "model_url": "",
+    "featured": true,
+    "active": true,
+    "created": "2026-12-01T08:21:02.813Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 7,
+  "fields": {
+    "name": "Open Bookshelf",
+    "slug": "open-bookshelf",
+    "category": 5,
+    "room": "Study",
+    "description": "A four-tier open shelf for books, plants and display pieces.",
+    "price": 4999,
+    "stock": 9,
+    "colors": [
+      "brown",
+      "white",
+      "black"
+    ],
+    "shape": "bookshelf",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T08:21:02.814Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 8,
+  "fields": {
+    "name": "Haven Queen Bed",
+    "slug": "haven-queen-bed",
+    "category": 6,
+    "room": "Bedroom",
+    "description": "An upholstered queen bed with a tall padded headboard.",
+    "price": 28999,
+    "stock": 5,
+    "colors": [
+      "beige",
+      "grey",
+      "blue"
+    ],
+    "shape": "bed",
+    "model_url": "",
+    "featured": true,
+    "active": true,
+    "created": "2026-12-01T08:21:02.815Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 9,
+  "fields": {
+    "name": "Terracotta Planter",
+    "slug": "terracotta-planter",
+    "category": 7,
+    "room": "Living Room",
+    "description": "A handmade planter with an easy-care indoor plant.",
+    "price": 1299,
+    "stock": 39,
+    "colors": [
+      "terracotta",
+      "white",
+      "black"
+    ],
+    "shape": "plant",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T08:21:02.818Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 10,
+  "fields": {
+    "name": "Oak Dining Table",
+    "slug": "oak-dining-table",
+    "category": 3,
+    "room": "Dining",
+    "description": "A four-seater dining table with tapered legs and a smooth oak-finish top.",
+    "price": 18499,
+    "stock": 6,
+    "colors": [
+      "brown",
+      "black"
+    ],
+    "shape": "dining_table",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T08:21:02.820Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 11,
+  "fields": {
+    "name": "Cozy Modern Canopy Bed Retreat",
+    "slug": "cozy-modern-canopy-bed-retreat",
+    "category": 6,
+    "room": "Bedroom",
+    "description": "Cozy Modern Canopy Bed Retreat. Sample product listing: edit the details in the admin panel.",
+    "price": 15999,
+    "stock": 5,
+    "colors": [
+      "green",
+      "beige",
+      "grey"
+    ],
+    "shape": "bed",
+    "model_url": "",
+    "featured": true,
+    "active": true,
+    "created": "2026-12-01T10:01:58.392Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 12,
+  "fields": {
+    "name": "Elegant Grey Upholstered Bed with Green Accents",
+    "slug": "elegant-grey-upholstered-bed-with-green-accents",
+    "category": 6,
+    "room": "Bedroom",
+    "description": "Elegant Grey Upholstered Bed with Green Accents. Sample product listing: edit the details in the admin panel.",
+    "price": 29699,
+    "stock": 8,
+    "colors": [
+      "green",
+      "grey",
+      "beige"
+    ],
+    "shape": "bed",
+    "model_url": "",
+    "featured": true,
+    "active": true,
+    "created": "2026-12-01T10:01:58.481Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 13,
+  "fields": {
+    "name": "Elegant King Bed with Green Accents",
+    "slug": "elegant-king-bed-with-green-accents",
+    "category": 6,
+    "room": "Bedroom",
+    "description": "Elegant King Bed with Green Accents. Sample product listing: edit the details in the admin panel.",
+    "price": 43399,
+    "stock": 11,
+    "colors": [
+      "green",
+      "beige",
+      "grey"
+    ],
+    "shape": "bed",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:01:58.565Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 14,
+  "fields": {
+    "name": "Emerald Velvet Tufted Bed with Botanical Accents",
+    "slug": "emerald-velvet-tufted-bed-with-botanical-accents",
+    "category": 6,
+    "room": "Bedroom",
+    "description": "Emerald Velvet Tufted Bed with Botanical Accents. Sample product listing: edit the details in the admin panel.",
+    "price": 20099,
+    "stock": 14,
+    "colors": [
+      "green",
+      "beige",
+      "grey"
+    ],
+    "shape": "bed",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:01:58.642Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 15,
+  "fields": {
+    "name": "Modern Walnut Storage Bed with Green Accents",
+    "slug": "modern-walnut-storage-bed-with-green-accents",
+    "category": 6,
+    "room": "Bedroom",
+    "description": "Modern Walnut Storage Bed with Green Accents. Sample product listing: edit the details in the admin panel.",
+    "price": 33799,
+    "stock": 17,
+    "colors": [
+      "green",
+      "brown",
+      "beige"
+    ],
+    "shape": "bed",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:01:58.719Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 16,
+  "fields": {
+    "name": "Natural Wood Rattan Bed with Green Accents",
+    "slug": "natural-wood-rattan-bed-with-green-accents",
+    "category": 6,
+    "room": "Bedroom",
+    "description": "Natural Wood Rattan Bed with Green Accents. Sample product listing: edit the details in the admin panel.",
+    "price": 47399,
+    "stock": 20,
+    "colors": [
+      "green",
+      "brown",
+      "beige"
+    ],
+    "shape": "bed",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:01:58.809Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 17,
+  "fields": {
+    "name": "Sage Accents on a White Bunk Bed",
+    "slug": "sage-accents-on-a-white-bunk-bed",
+    "category": 6,
+    "room": "Bedroom",
+    "description": "Sage Accents on a White Bunk Bed. Sample product listing: edit the details in the admin panel.",
+    "price": 24099,
+    "stock": 7,
+    "colors": [
+      "green",
+      "white",
+      "beige"
+    ],
+    "shape": "bed",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:01:58.896Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 18,
+  "fields": {
+    "name": "Terracotta Scalloped Headboard Bed",
+    "slug": "terracotta-scalloped-headboard-bed",
+    "category": 6,
+    "room": "Bedroom",
+    "description": "Terracotta Scalloped Headboard Bed. Sample product listing: edit the details in the admin panel.",
+    "price": 37799,
+    "stock": 10,
+    "colors": [
+      "terracotta",
+      "green",
+      "beige"
+    ],
+    "shape": "bed",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:01:58.979Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 19,
+  "fields": {
+    "name": "Walnut Bed with Sage Green Accents",
+    "slug": "walnut-bed-with-sage-green-accents",
+    "category": 6,
+    "room": "Bedroom",
+    "description": "Walnut Bed with Sage Green Accents. Sample product listing: edit the details in the admin panel.",
+    "price": 51499,
+    "stock": 13,
+    "colors": [
+      "green",
+      "brown",
+      "beige"
+    ],
+    "shape": "bed",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:01:59.064Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 20,
+  "fields": {
+    "name": "Warm Teak Platform Bed Retreat",
+    "slug": "warm-teak-platform-bed-retreat",
+    "category": 6,
+    "room": "Bedroom",
+    "description": "Warm Teak Platform Bed Retreat. Sample product listing: edit the details in the admin panel.",
+    "price": 28199,
+    "stock": 16,
+    "colors": [
+      "brown",
+      "green",
+      "beige"
+    ],
+    "shape": "bed",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:01:59.150Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 21,
+  "fields": {
+    "name": "Classic Cognac Leather Wingback Chair",
+    "slug": "classic-cognac-leather-wingback-chair",
+    "category": 2,
+    "room": "Living Room",
+    "description": "Classic Cognac Leather Wingback Chair. Sample product listing: edit the details in the admin panel.",
+    "price": 4499,
+    "stock": 5,
+    "colors": [
+      "brown",
+      "green",
+      "beige"
+    ],
+    "shape": "armchair",
+    "model_url": "",
+    "featured": true,
+    "active": true,
+    "created": "2026-12-01T10:01:59.246Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 22,
+  "fields": {
+    "name": "Emerald Velvet Chair with Gold Legs",
+    "slug": "emerald-velvet-chair-with-gold-legs",
+    "category": 2,
+    "room": "Living Room",
+    "description": "Emerald Velvet Chair with Gold Legs. Sample product listing: edit the details in the admin panel.",
+    "price": 10199,
+    "stock": 7,
+    "colors": [
+      "green",
+      "gold",
+      "beige"
+    ],
+    "shape": "chair",
+    "model_url": "",
+    "featured": true,
+    "active": true,
+    "created": "2026-12-01T10:01:59.322Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 23,
+  "fields": {
+    "name": "Green Velvet Bar Stool",
+    "slug": "green-velvet-bar-stool",
+    "category": 2,
+    "room": "Living Room",
+    "description": "Green Velvet Bar Stool. Sample product listing: edit the details in the admin panel.",
+    "price": 15999,
+    "stock": 11,
+    "colors": [
+      "green",
+      "beige",
+      "grey"
+    ],
+    "shape": "chair",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:01:59.400Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 24,
+  "fields": {
+    "name": "Ivory Bouclé Swivel Armchair",
+    "slug": "ivory-boucle-swivel-armchair",
+    "category": 2,
+    "room": "Living Room",
+    "description": "Ivory Bouclé Swivel Armchair. Sample product listing: edit the details in the admin panel.",
+    "price": 6199,
+    "stock": 14,
+    "colors": [
+      "beige",
+      "green",
+      "grey"
+    ],
+    "shape": "armchair",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:01:59.479Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 25,
+  "fields": {
+    "name": "Ivory Bouclé Swivel Chair on Brass Pedestal",
+    "slug": "ivory-boucle-swivel-chair-on-brass-pedestal",
+    "category": 2,
+    "room": "Living Room",
+    "description": "Ivory Bouclé Swivel Chair on Brass Pedestal. Sample product listing: edit the details in the admin panel.",
+    "price": 11899,
+    "stock": 17,
+    "colors": [
+      "beige",
+      "gold",
+      "green"
+    ],
+    "shape": "armchair",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:01:59.574Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 26,
+  "fields": {
+    "name": "Mid-Century Cane Dining Chair",
+    "slug": "mid-century-cane-dining-chair",
+    "category": 2,
+    "room": "Living Room",
+    "description": "Mid-Century Cane Dining Chair. Sample product listing: edit the details in the admin panel.",
+    "price": 17699,
+    "stock": 20,
+    "colors": [
+      "green",
+      "beige",
+      "grey"
+    ],
+    "shape": "chair",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:01:59.675Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 27,
+  "fields": {
+    "name": "Modern Ergonomic Office Chair",
+    "slug": "modern-ergonomic-office-chair",
+    "category": 2,
+    "room": "Living Room",
+    "description": "Modern Ergonomic Office Chair. Sample product listing: edit the details in the admin panel.",
+    "price": 7899,
+    "stock": 7,
+    "colors": [
+      "green",
+      "beige",
+      "grey"
+    ],
+    "shape": "chair",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:01:59.751Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 28,
+  "fields": {
+    "name": "Mustard Velvet Channel-Tufted Lounge Chair",
+    "slug": "mustard-velvet-channel-tufted-lounge-chair",
+    "category": 2,
+    "room": "Living Room",
+    "description": "Mustard Velvet Channel-Tufted Lounge Chair. Sample product listing: edit the details in the admin panel.",
+    "price": 13599,
+    "stock": 9,
+    "colors": [
+      "mustard",
+      "green",
+      "beige"
+    ],
+    "shape": "armchair",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:01:59.829Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 29,
+  "fields": {
+    "name": "Warm Wooden Folding Chair",
+    "slug": "warm-wooden-folding-chair",
+    "category": 2,
+    "room": "Living Room",
+    "description": "Warm Wooden Folding Chair. Sample product listing: edit the details in the admin panel.",
+    "price": 19399,
+    "stock": 13,
+    "colors": [
+      "brown",
+      "green",
+      "beige"
+    ],
+    "shape": "chair",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:01:59.909Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 30,
+  "fields": {
+    "name": "Woven Rattan Accent Chair",
+    "slug": "woven-rattan-accent-chair",
+    "category": 2,
+    "room": "Living Room",
+    "description": "Woven Rattan Accent Chair. Sample product listing: edit the details in the admin panel.",
+    "price": 9599,
+    "stock": 16,
+    "colors": [
+      "beige",
+      "green",
+      "grey"
+    ],
+    "shape": "armchair",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:00.009Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 31,
+  "fields": {
+    "name": "Cozy Boho Macramé Wall Display",
+    "slug": "cozy-boho-macrame-wall-display",
+    "category": 7,
+    "room": "Living Room",
+    "description": "Cozy Boho Macramé Wall Display. Sample product listing: edit the details in the admin panel.",
+    "price": 899,
+    "stock": 5,
+    "colors": [
+      "green",
+      "beige",
+      "grey"
+    ],
+    "shape": "plant",
+    "model_url": "",
+    "featured": true,
+    "active": true,
+    "created": "2026-12-01T10:02:00.107Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 32,
+  "fields": {
+    "name": "Cozy Botanical Scented Candle Trio",
+    "slug": "cozy-botanical-scented-candle-trio",
+    "category": 7,
+    "room": "Living Room",
+    "description": "Cozy Botanical Scented Candle Trio. Sample product listing: edit the details in the admin panel.",
+    "price": 3199,
+    "stock": 7,
+    "colors": [
+      "green",
+      "beige",
+      "grey"
+    ],
+    "shape": "plant",
+    "model_url": "",
+    "featured": true,
+    "active": true,
+    "created": "2026-12-01T10:02:00.215Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 33,
+  "fields": {
+    "name": "Elegant Brass-Framed Round Mirror",
+    "slug": "elegant-brass-framed-round-mirror",
+    "category": 7,
+    "room": "Living Room",
+    "description": "Elegant Brass-Framed Round Mirror. Sample product listing: edit the details in the admin panel.",
+    "price": 5399,
+    "stock": 11,
+    "colors": [
+      "gold",
+      "green",
+      "beige"
+    ],
+    "shape": "plant",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:00.293Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 34,
+  "fields": {
+    "name": "Framed Botanical Geometry in Gold and Green",
+    "slug": "framed-botanical-geometry-in-gold-and-green",
+    "category": 7,
+    "room": "Living Room",
+    "description": "Framed Botanical Geometry in Gold and Green. Sample product listing: edit the details in the admin panel.",
+    "price": 1599,
+    "stock": 14,
+    "colors": [
+      "green",
+      "gold",
+      "beige"
+    ],
+    "shape": "plant",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:00.380Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 35,
+  "fields": {
+    "name": "Hammered Brass Lotus Bowl",
+    "slug": "hammered-brass-lotus-bowl",
+    "category": 7,
+    "room": "Living Room",
+    "description": "Hammered Brass Lotus Bowl. Sample product listing: edit the details in the admin panel.",
+    "price": 3799,
+    "stock": 17,
+    "colors": [
+      "gold",
+      "green",
+      "beige"
+    ],
+    "shape": "plant",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:00.467Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 36,
+  "fields": {
+    "name": "Luxe Emerald and Gold Pillow Arrangement",
+    "slug": "luxe-emerald-and-gold-pillow-arrangement",
+    "category": 7,
+    "room": "Living Room",
+    "description": "Luxe Emerald and Gold Pillow Arrangement. Sample product listing: edit the details in the admin panel.",
+    "price": 6099,
+    "stock": 20,
+    "colors": [
+      "green",
+      "gold",
+      "beige"
+    ],
+    "shape": "plant",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:00.560Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 37,
+  "fields": {
+    "name": "Natural Braided Jute Rug Spiral",
+    "slug": "natural-braided-jute-rug-spiral",
+    "category": 7,
+    "room": "Living Room",
+    "description": "Natural Braided Jute Rug Spiral. Sample product listing: edit the details in the admin panel.",
+    "price": 2199,
+    "stock": 7,
+    "colors": [
+      "beige",
+      "green",
+      "grey"
+    ],
+    "shape": "plant",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:00.643Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 38,
+  "fields": {
+    "name": "Ribbed Terracotta Pot with Lush Monstera",
+    "slug": "ribbed-terracotta-pot-with-lush-monstera",
+    "category": 7,
+    "room": "Living Room",
+    "description": "Ribbed Terracotta Pot with Lush Monstera. Sample product listing: edit the details in the admin panel.",
+    "price": 4499,
+    "stock": 10,
+    "colors": [
+      "terracotta",
+      "green",
+      "beige"
+    ],
+    "shape": "plant",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:00.725Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 39,
+  "fields": {
+    "name": "Three Green and Cream Ceramic Vases",
+    "slug": "three-green-and-cream-ceramic-vases",
+    "category": 7,
+    "room": "Living Room",
+    "description": "Three Green and Cream Ceramic Vases. Sample product listing: edit the details in the admin panel.",
+    "price": 6799,
+    "stock": 13,
+    "colors": [
+      "green",
+      "beige",
+      "grey"
+    ],
+    "shape": "plant",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:00.816Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 40,
+  "fields": {
+    "name": "Warm Botanical Gallery Display",
+    "slug": "warm-botanical-gallery-display",
+    "category": 7,
+    "room": "Living Room",
+    "description": "Warm Botanical Gallery Display. Sample product listing: edit the details in the admin panel.",
+    "price": 2899,
+    "stock": 16,
+    "colors": [
+      "green",
+      "beige",
+      "grey"
+    ],
+    "shape": "plant",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:00.907Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 41,
+  "fields": {
+    "name": "Adjustable Black Lamp with Warm Glow",
+    "slug": "adjustable-black-lamp-with-warm-glow",
+    "category": 4,
+    "room": "Living Room",
+    "description": "Adjustable Black Lamp with Warm Glow. Sample product listing: edit the details in the admin panel.",
+    "price": 1799,
+    "stock": 5,
+    "colors": [
+      "black",
+      "green",
+      "beige"
+    ],
+    "shape": "lamp",
+    "model_url": "",
+    "featured": true,
+    "active": true,
+    "created": "2026-12-01T10:02:00.986Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 42,
+  "fields": {
+    "name": "Antique Brass Fluted Glass Sconce",
+    "slug": "antique-brass-fluted-glass-sconce",
+    "category": 4,
+    "room": "Living Room",
+    "description": "Antique Brass Fluted Glass Sconce. Sample product listing: edit the details in the admin panel.",
+    "price": 5899,
+    "stock": 8,
+    "colors": [
+      "gold",
+      "green",
+      "beige"
+    ],
+    "shape": "lamp",
+    "model_url": "",
+    "featured": true,
+    "active": true,
+    "created": "2026-12-01T10:02:01.068Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 43,
+  "fields": {
+    "name": "Brushed Gold Chandelier with Ribbed Glass Shades",
+    "slug": "brushed-gold-chandelier-with-ribbed-glass-shades",
+    "category": 4,
+    "room": "Living Room",
+    "description": "Brushed Gold Chandelier with Ribbed Glass Shades. Sample product listing: edit the details in the admin panel.",
+    "price": 10099,
+    "stock": 11,
+    "colors": [
+      "gold",
+      "green",
+      "beige"
+    ],
+    "shape": "lamp",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:01.152Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 44,
+  "fields": {
+    "name": "Brushed Gold Pendant Light Glow",
+    "slug": "brushed-gold-pendant-light-glow",
+    "category": 4,
+    "room": "Living Room",
+    "description": "Brushed Gold Pendant Light Glow. Sample product listing: edit the details in the admin panel.",
+    "price": 2999,
+    "stock": 14,
+    "colors": [
+      "gold",
+      "green",
+      "beige"
+    ],
+    "shape": "lamp",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:01.223Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 45,
+  "fields": {
+    "name": "Cream Ribbed Ceramic Table Lamp",
+    "slug": "cream-ribbed-ceramic-table-lamp",
+    "category": 4,
+    "room": "Living Room",
+    "description": "Cream Ribbed Ceramic Table Lamp. Sample product listing: edit the details in the admin panel.",
+    "price": 7199,
+    "stock": 17,
+    "colors": [
+      "beige",
+      "green",
+      "grey"
+    ],
+    "shape": "lamp",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:01.300Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 46,
+  "fields": {
+    "name": "Modern Gold Arc Floor Lamp",
+    "slug": "modern-gold-arc-floor-lamp",
+    "category": 4,
+    "room": "Living Room",
+    "description": "Modern Gold Arc Floor Lamp. Sample product listing: edit the details in the admin panel.",
+    "price": 11299,
+    "stock": 20,
+    "colors": [
+      "gold",
+      "green",
+      "beige"
+    ],
+    "shape": "lamp",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:01.381Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 47,
+  "fields": {
+    "name": "Terracotta Leaf-Relief Table Lamp",
+    "slug": "terracotta-leaf-relief-table-lamp",
+    "category": 4,
+    "room": "Living Room",
+    "description": "Terracotta Leaf-Relief Table Lamp. Sample product listing: edit the details in the admin panel.",
+    "price": 4299,
+    "stock": 7,
+    "colors": [
+      "terracotta",
+      "green",
+      "beige"
+    ],
+    "shape": "lamp",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:01.455Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 48,
+  "fields": {
+    "name": "Walnut Tripod Lamp with Pothos Shelf Decor",
+    "slug": "walnut-tripod-lamp-with-pothos-shelf-decor",
+    "category": 4,
+    "room": "Living Room",
+    "description": "Walnut Tripod Lamp with Pothos Shelf Decor. Sample product listing: edit the details in the admin panel.",
+    "price": 8399,
+    "stock": 10,
+    "colors": [
+      "brown",
+      "green",
+      "beige"
+    ],
+    "shape": "lamp",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:01.530Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 49,
+  "fields": {
+    "name": "Warm Glow Ribbed Paper Lantern",
+    "slug": "warm-glow-ribbed-paper-lantern",
+    "category": 4,
+    "room": "Living Room",
+    "description": "Warm Glow Ribbed Paper Lantern. Sample product listing: edit the details in the admin panel.",
+    "price": 12599,
+    "stock": 13,
+    "colors": [
+      "green",
+      "beige",
+      "grey"
+    ],
+    "shape": "lamp",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:01.609Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 50,
+  "fields": {
+    "name": "Woven Rattan Pendant Lamp",
+    "slug": "woven-rattan-pendant-lamp",
+    "category": 4,
+    "room": "Living Room",
+    "description": "Woven Rattan Pendant Lamp. Sample product listing: edit the details in the admin panel.",
+    "price": 5499,
+    "stock": 16,
+    "colors": [
+      "beige",
+      "green",
+      "grey"
+    ],
+    "shape": "lamp",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:01.695Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 51,
+  "fields": {
+    "name": "Cream Bouclé Loveseat on Oak Legs",
+    "slug": "cream-boucle-loveseat-on-oak-legs",
+    "category": 1,
+    "room": "Living Room",
+    "description": "Cream Bouclé Loveseat on Oak Legs. Sample product listing: edit the details in the admin panel.",
+    "price": 18999,
+    "stock": 5,
+    "colors": [
+      "beige",
+      "brown",
+      "green"
+    ],
+    "shape": "sofa",
+    "model_url": "",
+    "featured": true,
+    "active": true,
+    "created": "2026-12-01T10:02:01.786Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 52,
+  "fields": {
+    "name": "Elegant Ivory Sofa with Botanical Accents",
+    "slug": "elegant-ivory-sofa-with-botanical-accents",
+    "category": 1,
+    "room": "Living Room",
+    "description": "Elegant Ivory Sofa with Botanical Accents. Sample product listing: edit the details in the admin panel.",
+    "price": 32299,
+    "stock": 8,
+    "colors": [
+      "beige",
+      "green",
+      "grey"
+    ],
+    "shape": "sofa",
+    "model_url": "",
+    "featured": true,
+    "active": true,
+    "created": "2026-12-01T10:02:01.867Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 53,
+  "fields": {
+    "name": "Emerald Velvet Sofa in Warm Studio Light",
+    "slug": "emerald-velvet-sofa-in-warm-studio-light",
+    "category": 1,
+    "room": "Living Room",
+    "description": "Emerald Velvet Sofa in Warm Studio Light. Sample product listing: edit the details in the admin panel.",
+    "price": 45599,
+    "stock": 11,
+    "colors": [
+      "green",
+      "beige",
+      "grey"
+    ],
+    "shape": "sofa",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:01.950Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 54,
+  "fields": {
+    "name": "Luxurious Midnight Blue Chesterfield Sofa",
+    "slug": "luxurious-midnight-blue-chesterfield-sofa",
+    "category": 1,
+    "room": "Living Room",
+    "description": "Luxurious Midnight Blue Chesterfield Sofa. Sample product listing: edit the details in the admin panel.",
+    "price": 22999,
+    "stock": 14,
+    "colors": [
+      "blue",
+      "green",
+      "beige"
+    ],
+    "shape": "sofa",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:02.031Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 55,
+  "fields": {
+    "name": "Modern Charcoal Sectional with Cream Accents",
+    "slug": "modern-charcoal-sectional-with-cream-accents",
+    "category": 1,
+    "room": "Living Room",
+    "description": "Modern Charcoal Sectional with Cream Accents. Sample product listing: edit the details in the admin panel.",
+    "price": 36299,
+    "stock": 17,
+    "colors": [
+      "beige",
+      "grey",
+      "green"
+    ],
+    "shape": "sofa",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:02.098Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 56,
+  "fields": {
+    "name": "Modern Grey L-Shaped Sectional Sofa",
+    "slug": "modern-grey-l-shaped-sectional-sofa",
+    "category": 1,
+    "room": "Living Room",
+    "description": "Modern Grey L-Shaped Sectional Sofa. Sample product listing: edit the details in the admin panel.",
+    "price": 49599,
+    "stock": 20,
+    "colors": [
+      "grey",
+      "green",
+      "beige"
+    ],
+    "shape": "sofa",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:02.174Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 57,
+  "fields": {
+    "name": "Modern Terracotta Leather Sofa",
+    "slug": "modern-terracotta-leather-sofa",
+    "category": 1,
+    "room": "Living Room",
+    "description": "Modern Terracotta Leather Sofa. Sample product listing: edit the details in the admin panel.",
+    "price": 26899,
+    "stock": 6,
+    "colors": [
+      "terracotta",
+      "green",
+      "beige"
+    ],
+    "shape": "sofa",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:02.256Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 58,
+  "fields": {
+    "name": "Mustard Velvet Mid-Century Loveseat",
+    "slug": "mustard-velvet-mid-century-loveseat",
+    "category": 1,
+    "room": "Living Room",
+    "description": "Mustard Velvet Mid-Century Loveseat. Sample product listing: edit the details in the admin panel.",
+    "price": 40199,
+    "stock": 10,
+    "colors": [
+      "mustard",
+      "green",
+      "beige"
+    ],
+    "shape": "sofa",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:02.337Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 59,
+  "fields": {
+    "name": "Olive Green Reclining Sofa",
+    "slug": "olive-green-reclining-sofa",
+    "category": 1,
+    "room": "Living Room",
+    "description": "Olive Green Reclining Sofa. Sample product listing: edit the details in the admin panel.",
+    "price": 53599,
+    "stock": 13,
+    "colors": [
+      "green",
+      "beige",
+      "grey"
+    ],
+    "shape": "sofa",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:02.439Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 60,
+  "fields": {
+    "name": "Teal Velvet Sofa Bed Showcase",
+    "slug": "teal-velvet-sofa-bed-showcase",
+    "category": 1,
+    "room": "Living Room",
+    "description": "Teal Velvet Sofa Bed Showcase. Sample product listing: edit the details in the admin panel.",
+    "price": 30899,
+    "stock": 16,
+    "colors": [
+      "blue",
+      "green",
+      "beige"
+    ],
+    "shape": "sofa",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:02.538Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 61,
+  "fields": {
+    "name": "Elegant White Wardrobe with Gold Trim",
+    "slug": "elegant-white-wardrobe-with-gold-trim",
+    "category": 5,
+    "room": "Study",
+    "description": "Elegant White Wardrobe with Gold Trim. Sample product listing: edit the details in the admin panel.",
+    "price": 4999,
+    "stock": 5,
+    "colors": [
+      "white",
+      "gold",
+      "green"
+    ],
+    "shape": "bookshelf",
+    "model_url": "",
+    "featured": true,
+    "active": true,
+    "created": "2026-12-01T10:02:02.614Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 62,
+  "fields": {
+    "name": "Industrial Black Metal and Wood Bookshelf Styled with Decor",
+    "slug": "industrial-black-metal-and-wood-bookshelf-styled-w",
+    "category": 5,
+    "room": "Study",
+    "description": "Industrial Black Metal and Wood Bookshelf Styled with Decor. Sample product listing: edit the details in the admin panel.",
+    "price": 14199,
+    "stock": 8,
+    "colors": [
+      "brown",
+      "black",
+      "green"
+    ],
+    "shape": "bookshelf",
+    "model_url": "",
+    "featured": true,
+    "active": true,
+    "created": "2026-12-01T10:02:02.702Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 63,
+  "fields": {
+    "name": "Mid-Century Rattan Sideboard with Botanical Decor",
+    "slug": "mid-century-rattan-sideboard-with-botanical-decor",
+    "category": 5,
+    "room": "Study",
+    "description": "Mid-Century Rattan Sideboard with Botanical Decor. Sample product listing: edit the details in the admin panel.",
+    "price": 23499,
+    "stock": 11,
+    "colors": [
+      "beige",
+      "green",
+      "grey"
+    ],
+    "shape": "bookshelf",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:02.788Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 64,
+  "fields": {
+    "name": "Mid-Century Walnut TV Console with Decor",
+    "slug": "mid-century-walnut-tv-console-with-decor",
+    "category": 5,
+    "room": "Study",
+    "description": "Mid-Century Walnut TV Console with Decor. Sample product listing: edit the details in the admin panel.",
+    "price": 7699,
+    "stock": 14,
+    "colors": [
+      "brown",
+      "green",
+      "beige"
+    ],
+    "shape": "bookshelf",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:02.873Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 65,
+  "fields": {
+    "name": "Styled Walnut Bookshelf with Natural Decor",
+    "slug": "styled-walnut-bookshelf-with-natural-decor",
+    "category": 5,
+    "room": "Study",
+    "description": "Styled Walnut Bookshelf with Natural Decor. Sample product listing: edit the details in the admin panel.",
+    "price": 16999,
+    "stock": 17,
+    "colors": [
+      "brown",
+      "green",
+      "beige"
+    ],
+    "shape": "bookshelf",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:02.959Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 66,
+  "fields": {
+    "name": "Walnut Glass-Front Display Cabinet",
+    "slug": "walnut-glass-front-display-cabinet",
+    "category": 5,
+    "room": "Study",
+    "description": "Walnut Glass-Front Display Cabinet. Sample product listing: edit the details in the admin panel.",
+    "price": 26199,
+    "stock": 20,
+    "colors": [
+      "brown",
+      "green",
+      "beige"
+    ],
+    "shape": "bookshelf",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:03.049Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 67,
+  "fields": {
+    "name": "Walnut Shoe Bench with Pothos Plant",
+    "slug": "walnut-shoe-bench-with-pothos-plant",
+    "category": 5,
+    "room": "Study",
+    "description": "Walnut Shoe Bench with Pothos Plant. Sample product listing: edit the details in the admin panel.",
+    "price": 10499,
+    "stock": 7,
+    "colors": [
+      "brown",
+      "green",
+      "beige"
+    ],
+    "shape": "bookshelf",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:03.135Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 68,
+  "fields": {
+    "name": "Warm Oak Dresser with Greenery and Vases",
+    "slug": "warm-oak-dresser-with-greenery-and-vases",
+    "category": 5,
+    "room": "Study",
+    "description": "Warm Oak Dresser with Greenery and Vases. Sample product listing: edit the details in the admin panel.",
+    "price": 19699,
+    "stock": 10,
+    "colors": [
+      "green",
+      "brown",
+      "beige"
+    ],
+    "shape": "bookshelf",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:03.233Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 69,
+  "fields": {
+    "name": "Warm Walnut Shelf Vignette",
+    "slug": "warm-walnut-shelf-vignette",
+    "category": 5,
+    "room": "Study",
+    "description": "Warm Walnut Shelf Vignette. Sample product listing: edit the details in the admin panel.",
+    "price": 28999,
+    "stock": 13,
+    "colors": [
+      "brown",
+      "green",
+      "beige"
+    ],
+    "shape": "bookshelf",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:03.326Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 70,
+  "fields": {
+    "name": "Woven Wicker Basket Collection",
+    "slug": "woven-wicker-basket-collection",
+    "category": 5,
+    "room": "Study",
+    "description": "Woven Wicker Basket Collection. Sample product listing: edit the details in the admin panel.",
+    "price": 13199,
+    "stock": 16,
+    "colors": [
+      "beige",
+      "green",
+      "grey"
+    ],
+    "shape": "bookshelf",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:03.423Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 71,
+  "fields": {
+    "name": "Elegant Gold Console Table Display",
+    "slug": "elegant-gold-console-table-display",
+    "category": 3,
+    "room": "Dining",
+    "description": "Elegant Gold Console Table Display. Sample product listing: edit the details in the admin panel.",
+    "price": 5999,
+    "stock": 5,
+    "colors": [
+      "gold",
+      "green",
+      "beige"
+    ],
+    "shape": "coffee_table",
+    "model_url": "",
+    "featured": true,
+    "active": true,
+    "created": "2026-12-01T10:02:03.504Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 72,
+  "fields": {
+    "name": "Minimalist White Writing Desk with Brass Handle",
+    "slug": "minimalist-white-writing-desk-with-brass-handle",
+    "category": 3,
+    "room": "Dining",
+    "description": "Minimalist White Writing Desk with Brass Handle. Sample product listing: edit the details in the admin panel.",
+    "price": 15999,
+    "stock": 8,
+    "colors": [
+      "white",
+      "gold",
+      "green"
+    ],
+    "shape": "desk",
+    "model_url": "",
+    "featured": true,
+    "active": true,
+    "created": "2026-12-01T10:02:03.579Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 73,
+  "fields": {
+    "name": "Modern Gold-Framed Marble Side Table",
+    "slug": "modern-gold-framed-marble-side-table",
+    "category": 3,
+    "room": "Dining",
+    "description": "Modern Gold-Framed Marble Side Table. Sample product listing: edit the details in the admin panel.",
+    "price": 25999,
+    "stock": 11,
+    "colors": [
+      "gold",
+      "green",
+      "beige"
+    ],
+    "shape": "coffee_table",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:03.654Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 74,
+  "fields": {
+    "name": "Modern Walnut Study Desk with Shelving",
+    "slug": "modern-walnut-study-desk-with-shelving",
+    "category": 3,
+    "room": "Dining",
+    "description": "Modern Walnut Study Desk with Shelving. Sample product listing: edit the details in the admin panel.",
+    "price": 8999,
+    "stock": 14,
+    "colors": [
+      "brown",
+      "green",
+      "beige"
+    ],
+    "shape": "desk",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:03.739Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 75,
+  "fields": {
+    "name": "Round Teak Coffee Table with Lower Shelf",
+    "slug": "round-teak-coffee-table-with-lower-shelf",
+    "category": 3,
+    "room": "Dining",
+    "description": "Round Teak Coffee Table with Lower Shelf. Sample product listing: edit the details in the admin panel.",
+    "price": 18999,
+    "stock": 17,
+    "colors": [
+      "brown",
+      "green",
+      "beige"
+    ],
+    "shape": "coffee_table",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:03.813Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 76,
+  "fields": {
+    "name": "Walnut Dining Set with Greenery",
+    "slug": "walnut-dining-set-with-greenery",
+    "category": 3,
+    "room": "Dining",
+    "description": "Walnut Dining Set with Greenery. Sample product listing: edit the details in the admin panel.",
+    "price": 28899,
+    "stock": 20,
+    "colors": [
+      "green",
+      "brown",
+      "beige"
+    ],
+    "shape": "dining_table",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:03.898Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 77,
+  "fields": {
+    "name": "Walnut Folding Laptop Tray Table",
+    "slug": "walnut-folding-laptop-tray-table",
+    "category": 3,
+    "room": "Dining",
+    "description": "Walnut Folding Laptop Tray Table. Sample product listing: edit the details in the admin panel.",
+    "price": 11899,
+    "stock": 7,
+    "colors": [
+      "brown",
+      "green",
+      "beige"
+    ],
+    "shape": "coffee_table",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:03.976Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 78,
+  "fields": {
+    "name": "Walnut Tulip Pedestal Dining Table",
+    "slug": "walnut-tulip-pedestal-dining-table",
+    "category": 3,
+    "room": "Dining",
+    "description": "Walnut Tulip Pedestal Dining Table. Sample product listing: edit the details in the admin panel.",
+    "price": 21899,
+    "stock": 10,
+    "colors": [
+      "brown",
+      "green",
+      "beige"
+    ],
+    "shape": "dining_table",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:04.060Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 79,
+  "fields": {
+    "name": "Warm Oak Dining Set with Woven Accents",
+    "slug": "warm-oak-dining-set-with-woven-accents",
+    "category": 3,
+    "room": "Dining",
+    "description": "Warm Oak Dining Set with Woven Accents. Sample product listing: edit the details in the admin panel.",
+    "price": 31899,
+    "stock": 13,
+    "colors": [
+      "brown",
+      "green",
+      "beige"
+    ],
+    "shape": "dining_table",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:04.138Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 80,
+  "fields": {
+    "name": "Warm Walnut Nesting Coffee Tables",
+    "slug": "warm-walnut-nesting-coffee-tables",
+    "category": 3,
+    "room": "Dining",
+    "description": "Warm Walnut Nesting Coffee Tables. Sample product listing: edit the details in the admin panel.",
+    "price": 14899,
+    "stock": 16,
+    "colors": [
+      "brown",
+      "green",
+      "beige"
+    ],
+    "shape": "coffee_table",
+    "model_url": "",
+    "featured": false,
+    "active": true,
+    "created": "2026-12-01T10:02:04.224Z"
+  }
+},
+{
+  "model": "catalog.category",
+  "pk": 1,
+  "fields": {
+    "name": "Sofas",
+    "slug": "sofas",
+    "description": "",
+    "image_url": "/media/site/sofa-emerald.jpg",
+    "order": 0,
+    "active": true
+  }
+},
+{
+  "model": "catalog.category",
+  "pk": 2,
+  "fields": {
+    "name": "Chairs",
+    "slug": "chairs",
+    "description": "",
+    "image_url": "/media/site/chair-boucle.jpg",
+    "order": 1,
+    "active": true
+  }
+},
+{
+  "model": "catalog.category",
+  "pk": 3,
+  "fields": {
+    "name": "Tables",
+    "slug": "tables",
+    "description": "",
+    "image_url": "/media/site/table-walnut.jpg",
+    "order": 2,
+    "active": true
+  }
+},
+{
+  "model": "catalog.category",
+  "pk": 4,
+  "fields": {
+    "name": "Lighting",
+    "slug": "lighting",
+    "description": "",
+    "image_url": "/media/site/lamp-arc.jpg",
+    "order": 3,
+    "active": true
+  }
+},
+{
+  "model": "catalog.category",
+  "pk": 5,
+  "fields": {
+    "name": "Storage",
+    "slug": "storage",
+    "description": "",
+    "image_url": "/media/site/console.jpg",
+    "order": 4,
+    "active": true
+  }
+},
+{
+  "model": "catalog.category",
+  "pk": 6,
+  "fields": {
+    "name": "Beds",
+    "slug": "beds",
+    "description": "",
+    "image_url": "/media/site/bedroom.jpg",
+    "order": 5,
+    "active": true
+  }
+},
+{
+  "model": "catalog.category",
+  "pk": 7,
+  "fields": {
+    "name": "Decor",
+    "slug": "decor",
+    "description": "",
+    "image_url": "/media/site/vase-ivory.jpg",
+    "order": 6,
+    "active": true
+  }
+}
+]

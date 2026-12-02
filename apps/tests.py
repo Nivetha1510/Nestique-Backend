@@ -927,6 +927,62 @@ class StoreTests(TestCase):
         with override_settings(MEDIA_CDN_ORIGIN=""):
             self.assertEqual(json.loads(MediaUrlMiddleware(lambda r: make())(request).content)["image"], "/media/site/hero.jpg")
 
+    def test_brevo_backend_posts_to_the_api_and_never_logs_the_key(self):
+        import urllib.error
+        from django.core.mail import EmailMultiAlternatives, send_mail
+        from config.brevo_email import BrevoEmailBackend, BrevoError
+        key = "xkeysib-SECRET123"
+        with override_settings(BREVO_API_KEY=key, EMAIL_BACKEND="config.brevo_email.BrevoEmailBackend",
+                               DEFAULT_FROM_EMAIL="NESTIQUE <no-reply@example.com>"):
+            with mock.patch("urllib.request.urlopen") as urlopen:
+                self.assertEqual(send_mail("Code", "Your code is 123456", None, ["a@example.com"]), 1)
+                msg = EmailMultiAlternatives("Hi", "plain", "Shop <s@example.com>", ["b@example.com"])
+                msg.attach_alternative("<b>html</b>", "text/html")
+                self.assertEqual(msg.send(), 1)
+            first, second = (c.args[0] for c in urlopen.call_args_list)
+            self.assertEqual((first.full_url, first.get_method()), ("https://api.brevo.com/v3/smtp/email", "POST"))
+            self.assertEqual(first.get_header("Api-key"), key)
+            body = json.loads(first.data)
+            self.assertEqual((body["sender"], body["to"], body["subject"], body["textContent"]),
+                             ({"email": "no-reply@example.com", "name": "NESTIQUE"}, [{"email": "a@example.com"}],
+                              "Code", "Your code is 123456"))
+            body = json.loads(second.data)
+            self.assertEqual((body["htmlContent"], body["textContent"]), ("<b>html</b>", "plain"))
+            error = urllib.error.HTTPError("u", 401, "x", {}, StringIO('{"message": "Key not found"}'))
+            with mock.patch("urllib.request.urlopen", side_effect=error), self.assertLogs("nestique", "ERROR") as logs:
+                with self.assertRaises(BrevoError):
+                    send_mail("Code", "x", None, ["a@example.com"])
+                self.assertEqual(send_mail("Code", "x", None, ["a@example.com"], fail_silently=True), 0)
+            self.assertIn("HTTP 401", logs.output[0])
+            self.assertNotIn("SECRET123", "".join(logs.output))
+        with override_settings(BREVO_API_KEY=""):
+            self.assertEqual(BrevoEmailBackend(fail_silently=True).send_messages([mail.EmailMessage("s", "b", "f@x.com", ["a@x.com"])]), 0)
+
+    def test_import_content_resets_sequences_one_statement_at_a_time_without_colour_codes(self):
+        from django.db import connection
+        from apps.catalog.models import Category
+        from apps.cms.management.commands import import_content_replace as icr
+        models = [Category, Product]
+        cursor = mock.MagicMock()
+        fake_ops = mock.MagicMock()
+        fake_ops.sequence_reset_sql.return_value = ["SELECT 1;", "SELECT 2;"]
+        with mock.patch.object(icr, "connection") as conn:
+            conn.ops = fake_ops
+            conn.cursor.return_value.__enter__.return_value = cursor
+            icr.reset_sequences(models)
+        style = fake_ops.sequence_reset_sql.call_args.args[0]
+        self.assertEqual(style.SQL_KEYWORD("SELECT"), "SELECT")  # no_style: plain text, no escape codes
+        self.assertEqual([c.args for c in cursor.execute.call_args_list], [("SELECT 1;",), ("SELECT 2;",)])
+        # the real statements for this database are plain text and run one by one
+        statements = connection.ops.sequence_reset_sql(icr.no_style(), models)
+        self.assertTrue(all("\x1b" not in s for s in statements))
+        with connection.cursor() as real:
+            icr_cursor_calls = 0
+            for s in statements:
+                real.execute(s)
+                icr_cursor_calls += 1
+        self.assertEqual(icr_cursor_calls, len(statements))
+
     def test_media_helpers_work_with_local_storage(self):
         from apps.common import media_exists, media_save
         with TemporaryDirectory() as media, override_settings(MEDIA_ROOT=media):
