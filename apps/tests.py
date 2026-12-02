@@ -996,6 +996,30 @@ class StoreTests(TestCase):
                 icr_cursor_calls += 1
         self.assertEqual(icr_cursor_calls, len(statements))
 
+    def test_login_flow_answers_are_valid_json_with_the_bucket_in_use(self):
+        from apps.catalog.models import ProductImage
+        product = Product.objects.first()
+        ProductImage.objects.create(product=product, url="/media/products/x.jpg", alt="x")
+        with override_settings(MEDIA_CDN_ORIGIN="https://pub-x.r2.dev"):
+            self.c.post("/api/cart/items", {"product_id": product.id, "color": product.colors[0], "qty": 1}, format="json")
+            self.c.post("/api/auth/register", {"name": "Asha", "email": "o@example.com", "password": "Strong@123"}, format="json")
+            answers = [self.c.post("/api/auth/verify-otp", {"code": code_from_mail()}, format="json"),
+                       self.c.get("/api/cart/"), self.c.get("/api/auth/me"), self.c.get("/api/products")]
+        for r in answers:
+            self.assertEqual(r.status_code, 200)
+            json.loads(r.content)  # never cut short or empty
+            self.assertEqual(int(r.get("Content-Length", len(r.content))), len(r.content))
+        self.assertIn(b"https://pub-x.r2.dev/products/x.jpg", answers[1].content)
+
+    def test_vercel_rewrites_keep_the_trailing_slash_of_api_paths(self):
+        # /api/cart/, /api/newsletter/, /api/auth/google/ need their slash; "/api/:path*" dropped it and Vercel answered
+        # with the web page (HTML, status 200) instead of the API
+        config = json.loads((Path(__file__).resolve().parents[2] / "frontend" / "vercel.json").read_text(encoding="utf-8"))
+        rewrites = {r["source"]: r["destination"] for r in config["rewrites"]}
+        self.assertEqual(rewrites["/api/(.*)"], "https://nestique-fjcx.onrender.com/api/$1")
+        self.assertEqual(rewrites["/media/(.*)"], "https://nestique-fjcx.onrender.com/media/$1")
+        self.assertNotIn("/api/:path*", rewrites)
+
     def test_media_helpers_work_with_local_storage(self):
         from apps.common import media_exists, media_save
         with TemporaryDirectory() as media, override_settings(MEDIA_ROOT=media):
