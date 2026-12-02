@@ -30,6 +30,26 @@ def policy():
     return "; ".join(f"{k} {v}" for k, v in parts.items())
 
 
+class MediaUrlMiddleware:
+    """With the bucket in use (USE_S3), turn saved addresses like "/media/site/hero.jpg" in JSON API answers into full
+    links (https://<bucket domain>/site/hero.jpg). Without the bucket nothing changes. The /media/ redirect still works
+    for addresses that are not in an API answer."""
+
+    def __init__(self, get_response):
+        self.get_response = get_response
+
+    def __call__(self, request):
+        response = self.get_response(request)
+        origin = settings.MEDIA_CDN_ORIGIN
+        if (origin and request.path.startswith("/api/") and not response.streaming
+                and response.get("Content-Type", "").startswith("application/json")):
+            media = settings.MEDIA_URL.encode()  # b"/media/"
+            body = response.content
+            if b'"' + media in body:
+                response.content = body.replace(b'"' + media, b'"' + origin.encode() + b"/")
+        return response
+
+
 class ContentSecurityPolicyMiddleware:
     def __init__(self, get_response):
         self.get_response = get_response

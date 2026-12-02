@@ -12,7 +12,7 @@ from django.core import mail
 from django.core.cache import cache
 from django.core.files.uploadedfile import SimpleUploadedFile
 from django.core.management import CommandError, call_command
-from django.http import HttpResponse
+from django.http import HttpResponse, JsonResponse
 from django.test import RequestFactory, TestCase, override_settings
 from rest_framework.test import APIClient
 
@@ -916,6 +916,16 @@ class StoreTests(TestCase):
             r = media_to_bucket(RequestFactory().get("/media/site/hero image.jpg"), "site/hero image.jpg")
             self.assertEqual((r.status_code, r["Location"]), (302, "https://media.example.com/site/hero%20image.jpg"))
             self.assertEqual(media_to_bucket(RequestFactory().get("/"), "../../etc/passwd").status_code, 404)
+
+    def test_api_answers_carry_full_bucket_links_only_when_the_bucket_is_in_use(self):
+        from config.middleware import MediaUrlMiddleware
+        make = lambda: JsonResponse({"image": "/media/site/hero.jpg", "x": "/other"})
+        request = RequestFactory().get("/api/home")
+        with override_settings(MEDIA_CDN_ORIGIN="https://pub-x.r2.dev"):
+            body = json.loads(MediaUrlMiddleware(lambda r: make())(request).content)
+        self.assertEqual(body, {"image": "https://pub-x.r2.dev/site/hero.jpg", "x": "/other"})
+        with override_settings(MEDIA_CDN_ORIGIN=""):
+            self.assertEqual(json.loads(MediaUrlMiddleware(lambda r: make())(request).content)["image"], "/media/site/hero.jpg")
 
     def test_media_helpers_work_with_local_storage(self):
         from apps.common import media_exists, media_save

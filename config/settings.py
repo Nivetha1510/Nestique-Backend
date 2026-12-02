@@ -119,6 +119,7 @@ MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",
     "whitenoise.middleware.WhiteNoiseMiddleware",  # Django's own static files (admin pages)
     "config.middleware.ContentSecurityPolicyMiddleware",
+    "config.middleware.MediaUrlMiddleware",  # API answers carry full bucket links when the bucket is in use
     "django.contrib.sessions.middleware.SessionMiddleware",
     "django.middleware.common.CommonMiddleware",
     "django.middleware.csrf.CsrfViewMiddleware",
@@ -203,6 +204,7 @@ if USE_S3:
             "url_protocol": "https:",
             "region_name": env("AWS_S3_REGION_NAME", "auto"),  # Cloudflare R2 uses "auto"
             "signature_version": "s3v4",
+            "addressing_style": env("AWS_S3_ADDRESSING_STYLE", "path"),  # R2 endpoints use path style
             "default_acl": None,  # no ACLs: R2 and new S3 buckets reject them
             "querystring_auth": False,  # public files are read only through the custom domain
             "file_overwrite": False,
